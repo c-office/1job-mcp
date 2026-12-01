@@ -1,8 +1,14 @@
 <p align="center"><img src="logo.png" width="96" alt="1Job logo"></p>
 
-# 1Job MCP server
+# 1Job MCP server: job application tracker for Claude, ChatGPT and Cursor
 
-Ask your AI about your job applications.
+Ask your AI about your job applications: follow-ups, interview prep, statuses, the exact resume you
+sent.
+
+[![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?style=for-the-badge)](https://cursor.com/en/install-mcp?name=1job&config=eyJ1cmwiOiJodHRwczovL2FwaS4xam9iLmFwcC9tY3AifQ==)
+[![Install in VS Code](https://img.shields.io/badge/Install_in-VS_Code-0098FF?style=for-the-badge)](https://insiders.vscode.dev/redirect/mcp/install?name=1job&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapi.1job.app%2Fmcp%22%7D)
+[![Claude Directory](https://img.shields.io/badge/Claude-Directory-D97757?style=for-the-badge)](https://claude.ai/directory/1job)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.c--office%2F1job-4f46e5?style=for-the-badge)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.c-office/1job)
 
 [1Job](https://1job.app) keeps every job you apply to: the posting as it was when you applied, the
 answers you submitted, the resume you sent, status history, notes and reminders (captured by the 1Job
@@ -19,8 +25,8 @@ It is a hosted (remote) server. There is nothing to install or run:
 https://api.1job.app/mcp
 ```
 
-Transport: Streamable HTTP. Sign-in: OAuth (your 1Job email plus a 6-digit code). Free for every
-1Job account.
+Transport: Streamable HTTP. Sign-in: OAuth (Google, or your email plus a 6-digit code). New to 1Job?
+The same sign-in creates your free account. Free for every 1Job account.
 
 ## Before you start
 
@@ -91,5 +97,13 @@ The server sees the copy of your applications that cloud sync keeps. It never re
 is only on your computer, and gets a resume file only when you ask, through a link that works for 10
 minutes. Disconnect an app or revoke a token any time in the extension (Settings, Connected apps).
 See the [privacy policy](https://1job.app/privacy/) and [full guide](https://1job.app/mcp/).
+
+## Good to know
+
+- **Who it is for:** job seekers who apply to many roles (LinkedIn, Greenhouse, Lever, Workday,
+  Ashby, Naukri and more) and want their AI assistant to remember every application.
+- **Works with:** Claude (claude.ai, Desktop, Code), ChatGPT, Cursor, VS Code (GitHub Copilot),
+  Gemini CLI, Cline, Windsurf, Codex and any MCP client that supports remote servers.
+- **Official MCP Registry:** `io.github.c-office/1job`.
 
 Questions: support@1job.app
